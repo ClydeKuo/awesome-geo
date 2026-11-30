@@ -111,3 +111,25 @@
     ko: SEO와 AI 검색 소식, 가이드, 도구, 행사, 채용 정보를 모은 Aleyda Solis의 주간 뉴스레터입니다.
     es: Boletín semanal de Aleyda Solis que recopila noticias, guías, herramientas, eventos y empleos de SEO y búsqueda con IA.
     de: Wöchentlicher Newsletter von Aleyda Solis mit News, Leitfäden, Tools, Events und Jobs zu SEO und KI-Suche.
+- id: the-geo-community
+  name: The GEO Community
+  url: https://thegeocommunity.com/
+  category: community
+  type: community
+  pricing: free
+  open_source: false
+  regions:
+  - global
+  desc:
+    en: Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
+- id: ai-search-signals-newsletter
+  name: AI Search Signals Newsletter
+  url: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464
+  category: community
+  type: newsletter
+  pricing: free
+  open_source: false
+  regions:
+  - global
+  desc:
+    en: LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
