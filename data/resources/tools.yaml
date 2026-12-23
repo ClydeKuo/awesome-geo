@@ -30,6 +30,16 @@
     ko: SEO와 GEO 관점에서 콘텐츠를 평가하고 ChatGPT, Google AI 등 AI 엔진의 브랜드 가시성을 모니터링하며, 상위 요금제에서 더 많은 엔진을 지원합니다.
     es: Puntúa el contenido para SEO y GEO y hace seguimiento de la visibilidad de marca en motores de IA como ChatGPT y Google AI; los planes superiores incluyen más motores.
     de: Bewertet Inhalte für SEO und GEO und überwacht die Markensichtbarkeit in KI-Suchmaschinen wie ChatGPT und Google AI, in höheren Tarifen mit weiteren Suchmaschinen.
+- id: agent-ready
+  name: Agent Ready
+  url: https://makeagentready.tech/
+  category: tools/content-audit
+  type: tool
+  pricing: freemium
+  open_source: false
+  regions: [global]
+  desc:
+    en: Checks AI crawler access, page structure and answerability in a website report with 28 checks.
 - id: geoready
   name: GeoReady
   url: https://geoready.dev
