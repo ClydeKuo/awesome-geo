@@ -245,6 +245,17 @@
     ko: 무료 Yoast SEO 플러그인에서 llms.txt 파일을 자동으로 생성·갱신하며, 핵심 콘텐츠를 자동 또는 수동으로 고를 수 있습니다.
     es: Genera y actualiza automáticamente un archivo llms.txt dentro del plugin gratuito Yoast SEO, con selección automática o manual del contenido clave.
     de: Erzeugt und aktualisiert im kostenlosen Plugin Yoast SEO automatisch eine llms.txt-Datei, wobei die wichtigsten Inhalte automatisch oder manuell ausgewählt werden.
+- id: rise-peak-llms-txt-generator
+  name: "Rise Peak llms.txt Generator"
+  url: https://risepeakdigital.com/tools/llms-txt-generator/
+  category: tools/llms-txt-generators
+  type: tool
+  pricing: free
+  open_source: false
+  regions:
+  - global
+  desc:
+    en: Free browser tool that builds an llms.txt in the llmstxt.org format, imports pasted URLs or sitemap snippets, and lints an existing file with 7 spec checks.
 - id: ai-crawler-bots
   name: ai-crawler-bots
   url: https://github.com/TryGeoSuite/ai-crawler-bots
